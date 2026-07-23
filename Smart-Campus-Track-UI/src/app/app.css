@@ -1,0 +1,24 @@
+body{
+    background:#e0e5ec;
+}
+
+/* Navbar */
+.neumorphism-nav{
+    background:#e0e5ec;
+    border-radius:20px;
+
+    box-shadow:
+        8px 8px 16px #b8bec7,
+        -8px -8px 16px #ffffff;
+}
+
+/* Main Card */
+.neumorphism-card{
+    background:#e0e5ec;
+    border-radius:20px;
+    min-height:80vh;
+
+    box-shadow:
+        10px 10px 20px #b8bec7,
+        -10px -10px 20px #ffffff;
+}
